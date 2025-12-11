@@ -28,7 +28,7 @@ const Header = () => {
 
   return (
     <div className="bg-orange-400">
-      <div className="flex justify-end items-center p-3">
+      <div className="flex justify-end items-center p-3 gap-3">
         {/* Left Section: Avatar + Upload */}
         <div className="flex items-center gap-3">
           <Link to="/user">
